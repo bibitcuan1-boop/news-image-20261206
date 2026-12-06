@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World — Sunday 6 December 2026</title>
+<style>
+  :root {
+    --paper: #f8f3e6;
+    --ink: #171717;
+    --grey: #4c4c4c;
+    --faint: #555;
+    --rule: #9c9c9c;
+    --accent: #a31621;
+    --serif: "Noto Serif", Georgia, "Times New Roman", serif;
+    --sans: "Noto Sans", Arial, Helvetica, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    padding: 20px 46px 12px;
+  }
+
+  /* --- nameplate --- */
+  .nameplate {
+    text-align: center;
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: 10px;
+    line-height: 1;
+    padding-bottom: 6px;
+    border-bottom: 4px solid var(--ink);
+  }
+  .dateline {
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 6px 0 4px;
+  }
+  .standfirst {
+    text-align: center;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--grey);
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  /* --- lead story --- */
+  .top-story {
+    padding: 8px 0 6px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .eyebrow {
+    font-family: var(--sans);
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+  }
+  .top-story h1 {
+    font-size: 40px;
+    line-height: 1.08;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .top-story p { font-size: 17.5px; line-height: 1.38; }
+
+  /* --- the four remaining stories --- */
+  .stories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 26px;
+    padding: 8px 0 4px;
+    border-bottom: 3px solid var(--ink);
+  }
+  .story { padding: 4px 0 8px; }
+  .story:nth-child(odd) {
+    border-right: 1px solid var(--rule);
+    padding-right: 26px;
+  }
+  .story:nth-child(1), .story:nth-child(2) {
+    border-bottom: 1px solid var(--rule);
+  }
+  .story h2 {
+    font-size: 23px;
+    line-height: 1.14;
+    font-weight: 900;
+    margin-bottom: 6px;
+  }
+  .story p { font-size: 15px; line-height: 1.4; }
+
+  /* --- footline --- */
+  .colophon {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    color: var(--faint);
+    padding-top: 8px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="nameplate">THE WORLD</div>
+    <div class="dateline">SUNDAY, 6 DECEMBER 2026 &nbsp;&middot;&nbsp; FIVE STORIES THAT SHAPED THE DAY</div>
+    <div class="standfirst">The world&rsquo;s news of Sunday 6 December 2026 &mdash; each story dated as it happened or was first reported.</div>
+  </header>
+
+  <main>
+    <article class="top-story">
+      <div class="eyebrow">United States &middot; Lead story</div>
+      <h1>Firing squad executes Fort Hood shooter, first since WWII</h1>
+      <p>Former Army Maj. Nidal Hasan was executed by firing squad on Saturday at Fort Hood, Texas &mdash; the first US military firing-squad execution since the Second World War. The 14-soldier detail fired at 1.14pm; Hasan, 56, was pronounced dead at 1.17pm, watched by 55 victims and family members. Hours earlier the Supreme Court had rejected his final appeal. Hasan killed 13 people and wounded 32 in a shooting rampage at the same base in 2009.</p>
+    </article>
+
+    <section class="stories">
+      <article class="story">
+        <div class="eyebrow">Pakistan</div>
+        <h2>Eight hostages killed as gunmen storm Barrick mine</h2>
+        <p>Eight hostages were killed &mdash; one Australian, two South Africans and five Pakistanis &mdash; after separatist gunmen stormed Barrick&rsquo;s Reko Diq copper-gold mine in Balochistan late on Friday and took dozens hostage. Security forces killed all seven attackers; one soldier also died. More than 1,000 workers were evacuated and Barrick suspended all operations. The Balochistan Liberation Front claimed the attack.</p>
+      </article>
+      <article class="story">
+        <div class="eyebrow">Saudi Arabia</div>
+        <h2>Coalition hits back as Houthis threaten Riyadh</h2>
+        <p>The Saudi-led coalition said on Saturday it had launched a &ldquo;decisive military response&rdquo; to Houthi attacks, after a missile struck a pier at the Farasan Red Sea port and air defences intercepted a ballistic missile aimed at Riyadh. The Houthis threatened to hit Riyadh&rsquo;s Al Faisaliah Tower and Aramco&rsquo;s headquarters, and warned airlines that Saudi airspace would become &ldquo;a theatre for our military operations&rdquo;.</p>
+      </article>
+      <article class="story">
+        <div class="eyebrow">Ukraine</div>
+        <h2>MI6 chief: 600,000 Russian troops killed in Ukraine</h2>
+        <p>More than 600,000 Russian troops have been killed in Ukraine since the full-scale invasion began nearly five years ago, MI6 chief Blaise Metreweli said on Saturday in a rare public speech at the Doha Forum &mdash; the highest toll yet given by a Western official. She put total Russian casualties above 1.6 million, with 50,000 killed or wounded each month, and said Russia had taken just over 0.3% of Ukrainian territory this year.</p>
+      </article>
+      <article class="story">
+        <div class="eyebrow">China</div>
+        <h2>US admiral: China&rsquo;s orbital test &ldquo;lifts veil&rdquo; on space war</h2>
+        <p>China&rsquo;s first orbital weapons test drew its first public US response on Saturday, as the commander of US forces in the Pacific called it &ldquo;brazen&rdquo; and said it &ldquo;lifts the veil on space warfare&rdquo;. Reuters reported on Friday that China used a satellite in late October to fire a projectile at a missile launched from the ground &mdash; the first known test of its kind.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <span>Sources: Reuters &middot; AP &middot; CNN &middot; SPA &middot; BBC &middot; WSJ</span>
+    <span>6 December 2026 &middot; Page 1</span>
+  </footer>
+</body>
+</html>
